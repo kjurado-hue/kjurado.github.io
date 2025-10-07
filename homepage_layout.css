@@ -1,0 +1,63 @@
+.green-box {
+	border: 2px solid green;
+	background-color: white;
+	padding: 5px;
+	margin-top: 10px;
+}
+
+.blue-box {
+	border: 2px dashed blue;
+	background-color: #E8FBFB;
+	padding: 5px;
+	margin-top: 10px;
+}
+
+.background-section {
+	background-image: url("https://img.freepik.com/free-photo/liquid-marbling-paint-texture-background-fluid-painting-abstract-texture-intensive-color-mix-wallpaper_1258-90684.jpg?semt=ais_hybrid&w=740&q=80");
+	background-size: cover;
+	background-position: center;
+	color: #333;
+	padding: 10px;
+	border-radius: 8px;
+}
+
+img {
+	float: right;
+	margin-left: 10px;
+	border-radius: 10px;
+}
+
+.clearfix {
+	clear: both;
+
+}
+
+.sidebar {
+	float: left;
+	width: 200px;
+	border: 2px solid #000;
+	background-color: #f0f0f0;
+	padding: 10px;
+	margin-right: 15px;
+}
+
+*:hover {
+	background-color: yellow;
+	transition: background-color 0.3s ease;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	background-color: #fafafa;
+	margin: 0;
+	padding: 20px;
+}
+
+a {
+	color:#0066cc;
+	text-decoration: none;
+}
+
+a:hover {
+	color: black;
+}
